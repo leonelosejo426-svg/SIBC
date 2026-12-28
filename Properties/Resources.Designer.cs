@@ -59,15 +59,5 @@ namespace SIBC.Properties {
                 resourceCulture = value;
             }
         }
-        
-        /// <summary>
-        ///   Busca un recurso adaptado de tipo System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap WhatsApp_Image_2026_01_29_at_1_09_19_PM__1_ {
-            get {
-                object obj = ResourceManager.GetObject("WhatsApp Image 2026-01-29 at 1.09.19 PM (1)", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
     }
 }

@@ -46,31 +46,55 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="BD\SesionDAO.cs" />
+    <Compile Include="Conexion\ConexionBD.cs" />
     <Compile Include="Estadistica1DataSet.Designer.cs">
       <AutoGen>True</AutoGen>
       <DesignTime>True</DesignTime>
       <DependentUpon>Estadistica1DataSet.xsd</DependentUpon>
     </Compile>
-    <Compile Include="Sesion.cs">
+    <Compile Include="Formularios\MenuPrincipal.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Sesion.Designer.cs">
+    <Compile Include="Formularios\MenuPrincipal.Designer.cs">
+      <DependentUpon>MenuPrincipal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\Sesion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\Sesion.Designer.cs">
       <DependentUpon>Sesion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formularios\SPeriodoDeCosecha.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formularios\SPeriodoDeCosecha.Designer.cs">
+      <DependentUpon>SPeriodoDeCosecha.cs</DependentUpon>
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SubFormularios\SubImprimir Colillas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SubFormularios\SubImprimir Colillas.Designer.cs">
+      <DependentUpon>SubImprimir Colillas.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Formularios\MenuPrincipal.resx">
+      <DependentUpon>MenuPrincipal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formularios\SPeriodoDeCosecha.resx">
+      <DependentUpon>SPeriodoDeCosecha.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
-      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
       <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
     </EmbeddedResource>
-    <Compile Include="Properties\Resources.Designer.cs">
-      <AutoGen>True</AutoGen>
-      <DependentUpon>Resources.resx</DependentUpon>
-      <DesignTime>True</DesignTime>
-    </Compile>
-    <EmbeddedResource Include="Sesion.resx">
+    <EmbeddedResource Include="Formularios\Sesion.resx">
       <DependentUpon>Sesion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubFormularios\SubImprimir Colillas.resx">
+      <DependentUpon>SubImprimir Colillas.cs</DependentUpon>
     </EmbeddedResource>
     <None Include="Estadistica1DataSet.xsc">
       <DependentUpon>Estadistica1DataSet.xsd</DependentUpon>
@@ -87,6 +111,11 @@
       <Generator>SettingsSingleFileGenerator</Generator>
       <LastGenOutput>Settings.Designer.cs</LastGenOutput>
     </None>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
     <Compile Include="Properties\Settings.Designer.cs">
       <AutoGen>True</AutoGen>
       <DependentUpon>Settings.settings</DependentUpon>
@@ -97,7 +126,7 @@
     <None Include="App.config" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="Resources\WhatsApp Image 2026-01-29 at 1.09.19 PM %281%29.jpeg" />
+    <Folder Include="Resources\" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
