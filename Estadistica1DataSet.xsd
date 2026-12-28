@@ -1,0 +1,162 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="Estadistica1DataSet" targetNamespace="http://tempuri.org/Estadistica1DataSet.xsd" xmlns:mstns="http://tempuri.org/Estadistica1DataSet.xsd" xmlns="http://tempuri.org/Estadistica1DataSet.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Settings" AppSettingsPropertyName="Estadistica1ConnectionString" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="Estadistica1ConnectionString (Settings)" ParameterPrefix="@" PropertyReference="ApplicationSettings.SIBC.Properties.Settings.GlobalReference.Default.Estadistica1ConnectionString" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="V_LotesenPergaminoSecoBodegaTableAdapter" GeneratorDataComponentClassName="V_LotesenPergaminoSecoBodegaTableAdapter" Name="V_LotesenPergaminoSecoBodega" UserDataComponentName="V_LotesenPergaminoSecoBodegaTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="Estadistica1ConnectionString (Settings)" DbObjectName="Estadistica1.dbo.V_LotesenPergaminoSecoBodega" DbObjectType="View" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="false">
+                    <CommandText>SELECT CDPERIODO, NC, LOTE, NO, Variedad, Pergamino, Ubic, Tipo, SacosS, Seco, Ingresado, Muestreado, NOMUESTRA, FCMUESTRA, Preparacion, Expr2, Expr1, Finca, LUGAR, Ubica, FECHASECO, [Fecha Trillo], Comprador, [Estado físico], Expr3, Marcas, Puntaje FROM dbo.V_LotesenPergaminoSecoBodega</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="CDPERIODO" DataSetColumn="CDPERIODO" />
+              <Mapping SourceColumn="NC" DataSetColumn="NC" />
+              <Mapping SourceColumn="LOTE" DataSetColumn="LOTE" />
+              <Mapping SourceColumn="NO" DataSetColumn="NO" />
+              <Mapping SourceColumn="Variedad" DataSetColumn="Variedad" />
+              <Mapping SourceColumn="Pergamino" DataSetColumn="Pergamino" />
+              <Mapping SourceColumn="Ubic" DataSetColumn="Ubic" />
+              <Mapping SourceColumn="Tipo" DataSetColumn="Tipo" />
+              <Mapping SourceColumn="SacosS" DataSetColumn="SacosS" />
+              <Mapping SourceColumn="Seco" DataSetColumn="Seco" />
+              <Mapping SourceColumn="Ingresado" DataSetColumn="Ingresado" />
+              <Mapping SourceColumn="Muestreado" DataSetColumn="Muestreado" />
+              <Mapping SourceColumn="NOMUESTRA" DataSetColumn="NOMUESTRA" />
+              <Mapping SourceColumn="FCMUESTRA" DataSetColumn="FCMUESTRA" />
+              <Mapping SourceColumn="Preparacion" DataSetColumn="Preparacion" />
+              <Mapping SourceColumn="Expr2" DataSetColumn="Expr2" />
+              <Mapping SourceColumn="Expr1" DataSetColumn="Expr1" />
+              <Mapping SourceColumn="Finca" DataSetColumn="Finca" />
+              <Mapping SourceColumn="LUGAR" DataSetColumn="LUGAR" />
+              <Mapping SourceColumn="Ubica" DataSetColumn="Ubica" />
+              <Mapping SourceColumn="FECHASECO" DataSetColumn="FECHASECO" />
+              <Mapping SourceColumn="Fecha Trillo" DataSetColumn="Fecha Trillo" />
+              <Mapping SourceColumn="Comprador" DataSetColumn="Comprador" />
+              <Mapping SourceColumn="Estado físico" DataSetColumn="Estado físico" />
+              <Mapping SourceColumn="Expr3" DataSetColumn="Expr3" />
+              <Mapping SourceColumn="Marcas" DataSetColumn="Marcas" />
+              <Mapping SourceColumn="Puntaje" DataSetColumn="Puntaje" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+        </Tables>
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="Estadistica1DataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="True" msprop:Generator_UserDSName="Estadistica1DataSet" msprop:Generator_DataSetName="Estadistica1DataSet">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="V_LotesenPergaminoSecoBodega" msprop:Generator_RowEvHandlerName="V_LotesenPergaminoSecoBodegaRowChangeEventHandler" msprop:Generator_RowDeletedName="V_LotesenPergaminoSecoBodegaRowDeleted" msprop:Generator_RowDeletingName="V_LotesenPergaminoSecoBodegaRowDeleting" msprop:Generator_RowEvArgName="V_LotesenPergaminoSecoBodegaRowChangeEvent" msprop:Generator_TablePropName="V_LotesenPergaminoSecoBodega" msprop:Generator_RowChangedName="V_LotesenPergaminoSecoBodegaRowChanged" msprop:Generator_RowChangingName="V_LotesenPergaminoSecoBodegaRowChanging" msprop:Generator_TableClassName="V_LotesenPergaminoSecoBodegaDataTable" msprop:Generator_RowClassName="V_LotesenPergaminoSecoBodegaRow" msprop:Generator_TableVarName="tableV_LotesenPergaminoSecoBodega" msprop:Generator_UserTableName="V_LotesenPergaminoSecoBodega">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="CDPERIODO" msprop:Generator_ColumnPropNameInRow="CDPERIODO" msprop:Generator_ColumnPropNameInTable="CDPERIODOColumn" msprop:Generator_ColumnVarNameInTable="columnCDPERIODO" msprop:Generator_UserColumnName="CDPERIODO" type="xs:int" minOccurs="0" />
+              <xs:element name="NC" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInRow="NC" msprop:Generator_ColumnPropNameInTable="NCColumn" msprop:Generator_ColumnVarNameInTable="columnNC" msprop:Generator_UserColumnName="NC" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="201" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="LOTE" msprop:Generator_ColumnPropNameInRow="LOTE" msprop:Generator_ColumnPropNameInTable="LOTEColumn" msprop:Generator_ColumnVarNameInTable="columnLOTE" msprop:Generator_UserColumnName="LOTE" type="xs:int" minOccurs="0" />
+              <xs:element name="NO" msprop:Generator_ColumnPropNameInRow="NO" msprop:Generator_ColumnPropNameInTable="NOColumn" msprop:Generator_ColumnVarNameInTable="columnNO" msprop:Generator_UserColumnName="NO" type="xs:int" minOccurs="0" />
+              <xs:element name="Variedad" msprop:Generator_ColumnPropNameInRow="Variedad" msprop:Generator_ColumnPropNameInTable="VariedadColumn" msprop:Generator_ColumnVarNameInTable="columnVariedad" msprop:Generator_UserColumnName="Variedad" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Pergamino" msprop:Generator_ColumnPropNameInRow="Pergamino" msprop:Generator_ColumnPropNameInTable="PergaminoColumn" msprop:Generator_ColumnVarNameInTable="columnPergamino" msprop:Generator_UserColumnName="Pergamino" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Ubic" msprop:Generator_ColumnPropNameInRow="Ubic" msprop:Generator_ColumnPropNameInTable="UbicColumn" msprop:Generator_ColumnVarNameInTable="columnUbic" msprop:Generator_UserColumnName="Ubic" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Tipo" msprop:Generator_ColumnPropNameInRow="Tipo" msprop:Generator_ColumnPropNameInTable="TipoColumn" msprop:Generator_ColumnVarNameInTable="columnTipo" msprop:Generator_UserColumnName="Tipo" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="SacosS" msprop:Generator_ColumnPropNameInRow="SacosS" msprop:Generator_ColumnPropNameInTable="SacosSColumn" msprop:Generator_ColumnVarNameInTable="columnSacosS" msprop:Generator_UserColumnName="SacosS" type="xs:int" minOccurs="0" />
+              <xs:element name="Seco" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInRow="Seco" msprop:Generator_ColumnPropNameInTable="SecoColumn" msprop:Generator_ColumnVarNameInTable="columnSeco" msprop:Generator_UserColumnName="Seco" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Ingresado" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInRow="Ingresado" msprop:Generator_ColumnPropNameInTable="IngresadoColumn" msprop:Generator_ColumnVarNameInTable="columnIngresado" msprop:Generator_UserColumnName="Ingresado" type="xs:double" minOccurs="0" />
+              <xs:element name="Muestreado" msprop:Generator_ColumnPropNameInRow="Muestreado" msprop:Generator_ColumnPropNameInTable="MuestreadoColumn" msprop:Generator_ColumnVarNameInTable="columnMuestreado" msprop:Generator_UserColumnName="Muestreado" type="xs:int" minOccurs="0" />
+              <xs:element name="NOMUESTRA" msprop:Generator_ColumnPropNameInRow="NOMUESTRA" msprop:Generator_ColumnPropNameInTable="NOMUESTRAColumn" msprop:Generator_ColumnVarNameInTable="columnNOMUESTRA" msprop:Generator_UserColumnName="NOMUESTRA" type="xs:int" minOccurs="0" />
+              <xs:element name="FCMUESTRA" msprop:Generator_ColumnPropNameInRow="FCMUESTRA" msprop:Generator_ColumnPropNameInTable="FCMUESTRAColumn" msprop:Generator_ColumnVarNameInTable="columnFCMUESTRA" msprop:Generator_UserColumnName="FCMUESTRA" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="Preparacion" msprop:Generator_ColumnPropNameInRow="Preparacion" msprop:Generator_ColumnPropNameInTable="PreparacionColumn" msprop:Generator_ColumnVarNameInTable="columnPreparacion" msprop:Generator_UserColumnName="Preparacion" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Expr2" msprop:Generator_ColumnPropNameInRow="Expr2" msprop:Generator_ColumnPropNameInTable="Expr2Column" msprop:Generator_ColumnVarNameInTable="columnExpr2" msprop:Generator_UserColumnName="Expr2" type="xs:int" minOccurs="0" />
+              <xs:element name="Expr1" msprop:Generator_ColumnPropNameInRow="Expr1" msprop:Generator_ColumnPropNameInTable="Expr1Column" msprop:Generator_ColumnVarNameInTable="columnExpr1" msprop:Generator_UserColumnName="Expr1" type="xs:int" minOccurs="0" />
+              <xs:element name="Finca" msprop:Generator_ColumnPropNameInRow="Finca" msprop:Generator_ColumnPropNameInTable="FincaColumn" msprop:Generator_ColumnVarNameInTable="columnFinca" msprop:Generator_UserColumnName="Finca" type="xs:int" minOccurs="0" />
+              <xs:element name="LUGAR" msprop:Generator_ColumnPropNameInRow="LUGAR" msprop:Generator_ColumnPropNameInTable="LUGARColumn" msprop:Generator_ColumnVarNameInTable="columnLUGAR" msprop:Generator_UserColumnName="LUGAR" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Ubica" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInRow="Ubica" msprop:Generator_ColumnPropNameInTable="UbicaColumn" msprop:Generator_ColumnVarNameInTable="columnUbica" msprop:Generator_UserColumnName="Ubica" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="1" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="FECHASECO" msprop:Generator_ColumnPropNameInRow="FECHASECO" msprop:Generator_ColumnPropNameInTable="FECHASECOColumn" msprop:Generator_ColumnVarNameInTable="columnFECHASECO" msprop:Generator_UserColumnName="FECHASECO" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="Fecha_x0020_Trillo" msprop:Generator_ColumnPropNameInRow="Fecha_Trillo" msprop:Generator_ColumnPropNameInTable="Fecha_TrilloColumn" msprop:Generator_ColumnVarNameInTable="columnFecha_Trillo" msprop:Generator_UserColumnName="Fecha Trillo" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="Comprador" msprop:Generator_ColumnPropNameInRow="Comprador" msprop:Generator_ColumnPropNameInTable="CompradorColumn" msprop:Generator_ColumnVarNameInTable="columnComprador" msprop:Generator_UserColumnName="Comprador" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="250" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Estado_x0020_físico" msprop:Generator_ColumnPropNameInRow="Estado_físico" msprop:Generator_ColumnPropNameInTable="Estado_físicoColumn" msprop:Generator_ColumnVarNameInTable="columnEstado_físico" msprop:Generator_UserColumnName="Estado físico" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Expr3" msprop:Generator_ColumnPropNameInRow="Expr3" msprop:Generator_ColumnPropNameInTable="Expr3Column" msprop:Generator_ColumnVarNameInTable="columnExpr3" msprop:Generator_UserColumnName="Expr3" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Marcas" msprop:Generator_ColumnPropNameInRow="Marcas" msprop:Generator_ColumnPropNameInTable="MarcasColumn" msprop:Generator_ColumnVarNameInTable="columnMarcas" msprop:Generator_UserColumnName="Marcas" type="xs:double" minOccurs="0" />
+              <xs:element name="Puntaje" msdata:ReadOnly="true" msprop:Generator_ColumnPropNameInRow="Puntaje" msprop:Generator_ColumnPropNameInTable="PuntajeColumn" msprop:Generator_ColumnVarNameInTable="columnPuntaje" msprop:Generator_UserColumnName="Puntaje" type="xs:float" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
