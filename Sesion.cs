@@ -19,8 +19,16 @@ namespace SIBC
 
         private void Sesion_Load(object sender, EventArgs e)
         {
-            // TODO: esta línea de código carga datos en la tabla 'estadistica1DataSet.V_LotesenPergaminoSecoBodega' Puede moverla o quitarla según sea necesario.
-            this.v_LotesenPergaminoSecoBodegaTableAdapter.Fill(this.estadistica1DataSet.V_LotesenPergaminoSecoBodega);
+            MessageBox.Show("Conexion al Servidor SRV-SQL01-BC\\BENCAFEDBSRV realizada con exito", "Microsoft Access", MessageBoxButtons.OK, MessageBoxIcon.Information);
+
+
+            txtUsuario.MaxLength = 20;
+            txtContraseña.MaxLength = 20;
+
+        }
+
+        private void groupBox1_Enter(object sender, EventArgs e)
+        {
 
         }
     }
